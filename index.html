@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/dk7xc62f3/image/upload/w_32,h_32,c_fill,r_max/548220619_17925097788133310_8119489059423218193_n_mwosox" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The One Clinic | عيادة ذا ون</title>
+
+    <link rel="preconnect" href="https://res.cloudinary.com" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-dark': '#004B4F',
+              'brand-accent': '#2DB5AA',
+            },
+            fontFamily: {
+              'sans': ['Tajawal', 'sans-serif'],
+            },
+            keyframes: {
+              'fade-in-up': {
+                '0%': {
+                  opacity: '0',
+                  transform: 'translateY(20px)'
+                },
+                '100%': {
+                  opacity: '1',
+                  transform: 'translateY(0)'
+                },
+              },
+              'scroll-vertical': {
+                '0%': { transform: 'translateY(0)' },
+                '100%': { transform: 'translateY(-50%)' },
+              },
+            },
+            animation: {
+              'fade-in-up': 'fade-in-up 0.8s ease-out forwards',
+              'scroll-vertical': 'scroll-vertical 40s linear infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Tajawal', sans-serif;
+        scroll-behavior: smooth;
+        background-color: #F8F9FA;
+        overflow-x: hidden;
+      }
+      .perspective-container {
+        perspective: 1000px;
+      }
+      .rotate-y-15 {
+        transform: rotateY(15deg);
+      }
+      .rotate-y-minus-15 {
+        transform: rotateY(-15deg);
+      }
+      .btn-3d {
+        position: relative;
+        border: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 0 #228E86; /* Darker teal for the 3D effect */
+        will-change: transform, box-shadow;
+      }
+      .btn-3d:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 0 #228E86, 0 0 35px rgba(45, 181, 170, 0.8); /* Add glow */
+      }
+      .btn-3d:active {
+        transform: translateY(2px);
+        box-shadow: 0 2px 0 #228E86;
+      }
+
+      .animated-section {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        will-change: opacity, transform;
+      }
+
+      .animated-section.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "vite": "https://aistudiocdn.com/vite@^7.1.7",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.3",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "url": "https://aistudiocdn.com/url@^0.11.4"
+  }
+}
+</script>
+
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
